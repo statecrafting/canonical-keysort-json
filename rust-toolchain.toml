@@ -1,3 +1,6 @@
+# Pinned exactly to the newest stable Rust: 1.100.1 is the stable release
+# rustup dates 2026-11-27. rust-version in Cargo.toml is the consumer's floor
+# and does not follow this pin.
 [toolchain]
 channel = "1.100.1"
 components = ["rustfmt", "clippy"]
