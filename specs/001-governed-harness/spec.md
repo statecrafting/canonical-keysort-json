@@ -313,3 +313,11 @@ changes, and the exit family is unchanged.
 Appending this section changes the recorded digest of the section above it,
 because spec-spine 0.31.0 and later count a heading's preceding blank line
 in the previous section; that section's prose is unchanged.
+
+## Zlib for `foldhash` alone (2026-12-23)
+
+`serde_json` 1.0.157 is the first version without RUSTSEC-2026-0649,
+RUSTSEC-2026-0650 and RUSTSEC-2026-0659. For `preserve_order`, which only this
+crate's tests turn on, it needs `foldhash`, whose licence is Zlib, a permissive
+one. `deny.toml` admits Zlib for that crate by name. It stays refused for every
+other dependency, and what a consumer of this library links is unchanged.
