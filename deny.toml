@@ -16,6 +16,9 @@ allow = [
   "Apache-2.0",
   "MIT",
 ]
+# `foldhash` alone may be Zlib: serde_json 1.0.154 and later need it for
+# `preserve_order`, which only this crate's tests turn on.
+exceptions = [{ allow = ["Zlib"], crate = "foldhash" }]
 
 [bans]
 multiple-versions = "warn"
