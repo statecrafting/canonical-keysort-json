@@ -84,6 +84,9 @@
     ".github/workflows/statecraft-ci.yml": {
       "contentHash": "5e86935095cbc9b1a3be01d2f4e40e01af0a32ca805f195340ab62a8bebe2a78"
     },
+    ".gitleaks.toml": {
+      "contentHash": "e05bec629bcc718b80827eaca2954651b296751155a2394c248568746bcb564a"
+    },
     ".mcp.json": {
       "contentHash": "267962ad307e5707f2a025ce1fa40b80d52cd0cf3f8c8bdb25d03a6459366a1a"
     },
@@ -121,7 +124,7 @@
       "contentHash": "87dd98d56ec17251d0cb2ed1152d3b63f816e6e8ae0a9d4df3e7325bc950bbaa"
     },
     "spec-spine.toml": {
-      "contentHash": "f3b822ecc278589aab984f8bddf049a0df3a62ddc8df14fd8e0368112cf5aaae"
+      "contentHash": "bea587ce0411b43c9d4c10e6152e6ea15ed1bda1673401598eb50ce58a16bfaf"
     },
     "src/lib.rs": {
       "contentHash": "5749cdb81949668167e6dcdd166a026b985f9c022754277c021b3d5f0e8583a8"
