@@ -1,0 +1,16 @@
+# The project's gitleaks configuration: the default rules, with one allowlist.
+# spec-spine's generated registry shards map each section anchor to the SHA-256
+# of its text. The generic-api-key rule reads such a line as a key when the
+# anchor contains the word "key", and this repository's own name does. Only a
+# line that holds nothing but an anchor and 64 lowercase hex digits, and only
+# in those shards, is allowed; anything else in a shard still fails.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "spec-spine section digests: a heading anchor and the SHA-256 of its text, in a generated registry shard"
+targetRules = ["generic-api-key"]
+condition = "AND"
+regexTarget = "line"
+paths = ['''^\.derived/spec-registry/by-spec/[^/]+\.json$''']
+regexes = ['''^\s*"[a-z0-9-]+": "[0-9a-f]{64}",?\s*$''']

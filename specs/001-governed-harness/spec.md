@@ -30,6 +30,7 @@ establishes:
   - { kind: file, path: ".mcp.json" }
   - { kind: file, path: "spec-spine.toml" }
   - { kind: file, path: "deny.toml" }
+  - { kind: file, path: ".gitleaks.toml" }
   - { kind: file, path: ".gitattributes" }
   - { kind: file, path: ".claude/settings.json" }
   - { kind: directory, path: ".claude/skills/" }
@@ -321,3 +322,15 @@ RUSTSEC-2026-0650 and RUSTSEC-2026-0659. For `preserve_order`, which only this
 crate's tests turn on, it needs `foldhash`, whose licence is Zlib, a permissive
 one. `deny.toml` admits Zlib for that crate by name. It stays refused for every
 other dependency, and what a consumer of this library links is unchanged.
+
+## One allowlist for the secret scan (2026-12-25)
+
+Statecraft profile revision 22 and later scan every commit of a pull request
+with gitleaks, and revision 49 reads the scan's configuration from the base
+commit, so it has to be here before the revision is adopted. The generated
+registry shards map each section anchor to the SHA-256 of its text, and the
+generic-api-key rule reads such a line as a key when the anchor contains the
+word "key", as this repository's own name does. `.gitleaks.toml` keeps every
+default rule and allows one shape for that one rule: a line that holds only an
+anchor and 64 lowercase hex digits, in a registry shard. The same line anywhere
+else still fails, and so does any other secret in a shard.
