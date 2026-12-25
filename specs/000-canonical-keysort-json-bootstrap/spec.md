@@ -177,3 +177,9 @@ README and module docs called this crate "Canonical JSON", which section 4's
 non-guarantees and the crate name both disclaim, and the published 0.1.0 docs
 predate the section 4 guidance on `canonicalize_value`. No emitted byte changes,
 so this is a patch release.
+
+**2026-12-25: the release workflow's token starts read-only.** With Statecraft
+profile revision 49 (spec 001) `release.yml` pins its actions by commit, leaves
+no checkout credentials behind and states `contents: read` for every job that
+does not state its own permissions. It still publishes with the registry token
+and still creates the GitHub release, so what a release is does not change.

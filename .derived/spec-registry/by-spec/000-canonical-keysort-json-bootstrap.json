@@ -33,14 +33,14 @@
     ],
     "risk": "low",
     "sectionDigests": {
-      "000-canonical-keysort-json-bootstrap": "7a2e340b7a9dd5628339c2fa8ddf336b066983b79557c2a820a43e0b5aeb50de",
+      "000-canonical-keysort-json-bootstrap": "67a30b878964ce7664d6b6ef6298ea3fe5a8844eb7ad471c5680b317731de13e",
       "1-purpose": "35d6daac86241167bf089aa0ef4aee07cf23fd7ae448d1f3b45b1a4b027f51ca",
       "2-scope": "f3f1e840439b16a1e04c8d62eaf0cb9c4ff01223eed2fa9b722c437de7e6b8a6",
       "3-provenance": "7ec5846e4a54c98fe811774da47a7b3ca75eff75164e5a34e2fd6b5d1697e125",
       "4-the-canonical-form-normative": "3e91db13874d56d4d07fe8a05b5bd96d5b12d10e215e5d7078e5a906cb20b47d",
       "5-established-units": "554e08d9b5d9c92e38528490a5cbde606c1af9a0490d592c5f8ea1c8aa16de7b",
       "6-verification": "9bf66b082dddf68f7116dcec5a66d36e0c64f90dcefc0df53189f54de7cec462",
-      "7-resolved-decisions": "c1bfb60760e4bdd4a6f8207757aa246c7f9d785a41fa45281d6a4cd3b3333658",
+      "7-resolved-decisions": "8f5fb98ddc27b9e56eca3e8a6c9826805078e383266baca0bac87c65bad495a1",
       "non-guarantees": "5ce85a8b9b1cf4721cd1c4b2b3411f88f3fe4c8715672c82083aa324f70fb6d6"
     },
     "sectionHeadings": [
@@ -59,6 +59,6 @@
     "summary": "Bootstrap spec for the canonical-keysort-json repository: a single-crate library that recursively lexicographically sorts object keys at the JSON serialization boundary, so values serialize byte-identically regardless of serde_json's preserve_order feature. Extracted (relicensed Apache-2.0 by the sole copyright holder) from the Open Agentic Platform's crates/canonical-json. It is the leaf dependency of attest-ledger and action-gate. This spec establishes the crate skeleton and seeds this repo's own spec corpus, which is governed by the pinned spec-spine library.\n",
     "title": "canonical-keysort-json bootstrap (deterministic JSON key-ordering library)"
   },
-  "shardHash": "101b65b48660cacb22eb9878f3050b26f706e4aa164c8ec0a438d2aa5cc83457",
+  "shardHash": "c1e62d8de1db936e9fb4e6f90e04f44b5525afb55facf166ee1348c0aa2c6b2e",
   "specVersion": "1.11.0"
 }
