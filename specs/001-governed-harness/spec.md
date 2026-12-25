@@ -334,3 +334,33 @@ word "key", as this repository's own name does. `.gitleaks.toml` keeps every
 default rule and allows one shape for that one rule: a line that holds only an
 anchor and 64 lowercase hex digits, in a registry shard. The same line anywhere
 else still fails, and so does any other secret in a shard.
+
+## Statecraft profile revision 49 (2026-12-25)
+
+This entry adopts `github-actions-rust` revision 49, from revision 21, rendered
+by the released statecraft-cli 0.3.0 with `env upgrade` and not by hand
+(renderer identity `041f78eff1cd5794d5bdc76c38729de217c49cee2599f75d19d9070392a6c7bb`,
+plan `setup-upgrade:7c829044ee10fc869ccfd35a4d857d57f4e1792b3b4d39142b33aaac77515ec5`).
+Under it the judging jobs take their tools and the tools' configuration from
+the base commit or from a verified release, install the pinned spec-spine from
+its attested release without a cache, and give their verdicts before anything
+of the change runs. A waiver that covers more than dependency manifests and
+lock files asks for the owner. `governance.owner_signers` is recorded, which
+every revision since 37 requires: a reserved act is then the owner's signature
+over the pull request's head, beside the environment approval.
+The exact pin in `spec-spine.toml` stays `=0.32.0`, and the
+environment record, which still named 0.31.0, now agrees with it. Four required
+jobs are new here, all from revision 22: `supply-chain`, `workflow-lint`,
+`sg-scan` and `secret-scan`. The policy also records the later revisions'
+parameters at their defaults (`freeDisk` false, `runner` `ubuntu-latest`,
+`supplyChain` `cargo`). The AI review now leaves out
+`.derived/`, where this repository keeps its compiled files, and no longer
+`.statecraft/derived/`, which it does not have. Apart from `governance.owner_signers`, no parameter this
+repository declared changes, every job it required stays required, and neither
+product behavior nor the exit family changes.
+
+The profile's `workflow-lint` job, new here, reads every workflow, so the ones
+this repository wrote (`ci.yml`, `govern.yml` and `release.yml`) change with it: each action is pinned to the
+commit its tag names today, the checkout leaves no credentials behind, and the
+token starts read-only. `govern.yml` reads the base branch
+name from its environment and not from text placed in the script. What a release publishes, and how, is unchanged.

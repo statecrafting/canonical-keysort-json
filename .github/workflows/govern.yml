@@ -37,9 +37,10 @@ jobs:
     steps:
       # `fetch-depth: 0` because the coupling gate compares a base to a head,
       # and a shallow clone has neither.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Install spec-spine
         run: |
@@ -51,8 +52,10 @@ jobs:
       # shards to the corpus without writing, so a stale tree is reported rather
       # than repaired: a gate that writes hides the defect it exists to find.
       - name: Governed loop
-        run: make gate BASE=origin/${{ github.base_ref || 'main' }}
         if: github.event_name != 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref || 'main' }}
+        run: make gate BASE="origin/$BASE_REF"
 
       # The coupling gate needs a base and a head, so it runs on pull_request
       # only. The PR body goes to a file and reaches the gate through
@@ -62,7 +65,8 @@ jobs:
         if: github.event_name == 'pull_request'
         env:
           PR_BODY: ${{ github.event.pull_request.body }}
+          BASE_REF: ${{ github.base_ref }}
         run: |
           printf '%s' "$PR_BODY" > "$RUNNER_TEMP/pr-body.txt"
           sh scripts/statecraft/gate.sh governance
-          .bin/spec-spine couple --base "origin/${{ github.base_ref }}" --head HEAD --pr-body "$RUNNER_TEMP/pr-body.txt"
+          .bin/spec-spine couple --base "origin/$BASE_REF" --head HEAD --pr-body "$RUNNER_TEMP/pr-body.txt"
