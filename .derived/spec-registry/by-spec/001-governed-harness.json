@@ -99,7 +99,7 @@
     "kind": "tooling",
     "risk": "medium",
     "sectionDigests": {
-      "001-the-governed-harness": "9335803fd440f2a31b70bd92122fae1e9db3b90eb85eaaa13831ea0e7aaf5258",
+      "001-the-governed-harness": "111cd14069c94a9eefd258c956e9f7502f1af6980b40c0c10f873589fe6010d2",
       "1-purpose": "4aad7f433669e8a19061f51d3bb0ffc6500a7a3e25a25642702f8753d6464623",
       "2-territory": "97b00d3abc8932559a18bac6551d84eed1362c09e0e8583e098002c55efdfd5b",
       "3-behavior": "2ecbe7c740a5a60df30469d66d4b894cda568d80a89f8e8b280a58c3b96d4de0",
@@ -112,7 +112,8 @@
       "managed-governance-refresh-2026-10-28": "d1ee6dcdcbb97951797737e3af8d5fd00c7f05ed2496bea95655deca5ada12c4",
       "one-allowlist-for-the-secret-scan-2026-12-25": "8e301a9f72a6db014592320075efecda65612fa468df77573ebc6cf0a1b5f1a8",
       "revision-29-prerequisites-spec-spine-0-32-0-and-deny-toml-2026-11-26": "deddd5920086808e0778c57deabc90d13dde3786a66954c1d1139c18621a6139",
-      "statecraft-profile-revision-49-2026-12-25": "37986596bae19c03fd97a509571f6b9e02e9cb303184d8b7cfab972770b0cca8",
+      "spec-spine-0-33-0-ahead-of-profile-revision-51-2026-12-26": "3299173bd0e1d6a1e4f85c389334428158da0716f84b1dabaf911cb1c5575bb2",
+      "statecraft-profile-revision-49-2026-12-25": "0f643980ceb9e739c366338ad37db67549779c9243bc4994a9aeb06ea1297b98",
       "zlib-for-foldhash-alone-2026-12-23": "a7d8c7d70b9706bf014e2fca97ae734ff7e9e94e2ca9e6132f82c7656c7d32fa"
     },
     "sectionHeadings": [
@@ -130,13 +131,14 @@
       "Revision 29 prerequisites: spec-spine 0.32.0 and deny.toml (2026-11-26)",
       "Zlib for `foldhash` alone (2026-12-23)",
       "One allowlist for the secret scan (2026-12-25)",
-      "Statecraft profile revision 49 (2026-12-25)"
+      "Statecraft profile revision 49 (2026-12-25)",
+      "spec-spine 0.33.0 ahead of profile revision 51 (2026-12-26)"
     ],
     "specPath": "specs/001-governed-harness/spec.md",
     "status": "approved",
     "summary": "This repository's own governance surface: the spec-spine gate chain, the committed .derived shard trees it compares against, the merge driver that keeps those shards mergeable, and the Claude Code session kit that constrains what an agent may do here. Spec 000 governs what the crate emits; this spec governs what the repository does to keep 000 honest. It exists because 000 section 4 became a normative cross-language contract while nothing mechanically checked that the corpus stating it stayed coherent with the code implementing it.\n",
     "title": "The governed harness (spec-spine self-governance and the session kit)"
   },
-  "shardHash": "0d4daebcb7e720426c4eef074206314c4fbb0120fbf6152bddeb3ab405bbb164",
+  "shardHash": "9e6633531797675a3b7cda22434edb84cfdd0b44ccfc595a3b7cf046d61a43df",
   "specVersion": "1.11.0"
 }
