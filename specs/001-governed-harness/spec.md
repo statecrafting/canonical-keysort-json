@@ -364,3 +364,13 @@ this repository wrote (`ci.yml`, `govern.yml` and `release.yml`) change with it:
 commit its tag names today, the checkout leaves no credentials behind, and the
 token starts read-only. `govern.yml` reads the base branch
 name from its environment and not from text placed in the script. What a release publishes, and how, is unchanged.
+
+## spec-spine 0.33.0 ahead of profile revision 51 (2026-12-26)
+
+The released statecraft-cli 0.4.0 registers `github-actions-rust` revision 51
+and links spec-spine-core 0.33.0. Its `env upgrade` withholds the whole profile
+while the exact pin differs from that, and the policy-isolation guard refuses
+`spec-spine.toml` beside other paths. So the pin moves to `=0.33.0` first and
+alone, with this entry and the regenerated records, and the profile upgrade
+follows. No managed file changes, and `check` and `lint` pass
+under 0.33.0 with no corpus edit.
