@@ -7,8 +7,9 @@ Code, Codex CLI, Cursor, and GitHub Copilot via the AAIF/Linux Foundation
 AGENTS.md standard. It is the single source for the init protocol: tooling that
 runs `/prime` reads the `## New Sessions` section to derive its plan.
 
-Governance uses `.bin/spec-spine`, installed by `make tools`. The exact
-`[meta] required_version = "=0.32.0"` pin rejects every mismatched binary.
+Governance uses `.bin/spec-spine`, installed by `make tools`. The exact pin,
+`[meta] required_version` in `spec-spine.toml`, rejects every mismatched binary. Read
+the version there: no other document repeats it.
 Bootstrap spec: `specs/000-canonical-keysort-json-bootstrap/spec.md`.
 
 ## New Sessions

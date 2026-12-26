@@ -94,8 +94,9 @@ governs the harness that keeps 000 honest. The compiled shard trees under
 `.gitattributes` merge driver and the `.derived/**/build-meta.json` gitignore
 entry are active, not forward-looking.
 
-Governance uses `.bin/spec-spine`, installed by `make tools`. The exact
-`[meta] required_version = "=0.32.0"` pin refuses mismatched binaries.
+Governance uses `.bin/spec-spine`, installed by `make tools`. The exact pin,
+`[meta] required_version` in `spec-spine.toml`, refuses mismatched binaries. Read
+the version there: no other document repeats it.
 
 Read compiled artifacts only through `spec-spine` subcommands, never with
 `jq`, `grep`, `python`, `awk` or `sed` over the shard JSON

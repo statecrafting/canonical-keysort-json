@@ -364,3 +364,11 @@ this repository wrote (`ci.yml`, `govern.yml` and `release.yml`) change with it:
 commit its tag names today, the checkout leaves no credentials behind, and the
 token starts read-only. `govern.yml` reads the base branch
 name from its environment and not from text placed in the script. What a release publishes, and how, is unchanged.
+
+## The engine version is named once (2026-12-26)
+
+`AGENTS.md` and `CLAUDE.md` repeated the exact spec-spine version. The
+policy-isolation guard refuses `spec-spine.toml` beside either file, so every
+move of the pin left both naming the old version until a later change. They now
+point to `[meta] required_version` in `spec-spine.toml` and name no version. The
+pin itself does not change here.
