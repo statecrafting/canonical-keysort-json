@@ -374,3 +374,24 @@ while the exact pin differs from that, and the policy-isolation guard refuses
 alone, with this entry and the regenerated records, and the profile upgrade
 follows. No managed file changes, and `check` and `lint` pass
 under 0.33.0 with no corpus edit.
+
+## Statecraft profile revision 51 (2026-12-26)
+
+This entry adopts `github-actions-rust` revision 51, from revision 49, rendered
+by the released statecraft-cli 0.4.0 with `env upgrade` and not by hand
+(renderer identity `832b33119b0193d584c5188042b8fa203e8303e9aee2353ce95b60fe66b5b723`,
+plan `setup-upgrade:e8acd4a401d6d49db0dae063c5447043daee757bb760192bd1051fb5fefea672`).
+Under it the owner's signature may name the content of a change, so a rebase
+that keeps the change keeps the signature; a signature over one head stays
+valid. The gate job may also read checks. Revision 51 adds
+`review.bump_labels`, an optional setting that this repository does not
+declare. No recorded parameter and no required check changes, and neither do
+product behavior and the exit family.
+
+## The engine version is named once (2026-12-26)
+
+`AGENTS.md` and `CLAUDE.md` repeated the exact spec-spine version. The
+policy-isolation guard refuses `spec-spine.toml` beside either file, so every
+move of the pin left both naming the old version until a later change. They now
+point to `[meta] required_version` in `spec-spine.toml` and name no version. The
+pin itself does not change here.
