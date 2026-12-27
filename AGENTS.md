@@ -197,11 +197,11 @@ The skills the loop calls:
 - `/commit`: create a git commit with an impact-focused conventional message, spec ordinal as scope.
 - `/code-review`: review the working diff for correctness bugs, spec drift, and illegitimate mid-build spec edits.
 
-Every skill is repository-invariant and byte-identical to the spec-spine kit:
-the project layer (the binary invocation, the version pin, the gate command
+Every skill is repository-invariant. The skills came from the spec-spine kit,
+which spec-spine removed in its release 0.23.0. The project layer (the binary invocation, the version pin, the gate command
 list, the stack gate, the never-touch artefacts) lives in this file and in the
 path-scoped rules, and each skill says what it reads from where under
-`## Project layer`. A kit update is therefore a copy, not a merge.
+`## Project layer`.
 
 ## Conventions
 
