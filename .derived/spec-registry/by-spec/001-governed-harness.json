@@ -99,12 +99,12 @@
     "kind": "tooling",
     "risk": "medium",
     "sectionDigests": {
-      "001-the-governed-harness": "488fa2cdaedbf078272d2153dc9647156751ff2d80b66d8a92f0b1b3beb55cce",
+      "001-the-governed-harness": "e782f482e5b77dd361dff121fd32f7a069e85ababa7a61c58492e66bf978d082",
       "1-purpose": "4aad7f433669e8a19061f51d3bb0ffc6500a7a3e25a25642702f8753d6464623",
       "2-territory": "97b00d3abc8932559a18bac6551d84eed1362c09e0e8583e098002c55efdfd5b",
-      "3-behavior": "2ecbe7c740a5a60df30469d66d4b894cda568d80a89f8e8b280a58c3b96d4de0",
+      "3-behavior": "c9bb2834b5d0391a7461c41b2851f233bcf03d2a4b83a03a72aa49ff8e916326",
       "4-out-of-scope": "7e72b55905c030d8022317051a3a8f1eacc21acf37c3b44771069b2e5ddd02d5",
-      "5-verification": "0360e2cfd4219e41e32032e9e190251ae52ad1ca18ce2df3d151396ae5438e7c",
+      "5-verification": "5c732ab332c83568d09580e4e008ecbf81da3264016658d7da5962dd8f8de70d",
       "6-resolved-decisions": "354a505e89848c0ee4c7202e330c07de285e8149595213ccdf926639f3a291fe",
       "managed-governance-enrollment-2026-10-02": "80de4704e3a13ae85148205d8d32395e7fd314a9da65ab5cc81ef72110dde2d6",
       "managed-governance-refresh-2026-10-02": "7737545343c205137aadee3d3fb98af067265048a4baa8309cf36dee6af5e3fe",
@@ -115,7 +115,8 @@
       "spec-spine-0-33-0-ahead-of-profile-revision-51-2026-12-26": "b4bb05414608ab07b6c6feb6678dfdaaf308b0018cadfe17e5c7979543ed4023",
       "statecraft-profile-revision-49-2026-12-25": "0f643980ceb9e739c366338ad37db67549779c9243bc4994a9aeb06ea1297b98",
       "statecraft-profile-revision-51-2026-12-26": "63f93b9b3806f10c53d304626090e66248a2c9928a4e00dfcd11248d22bb731b",
-      "the-engine-version-is-named-once-2026-12-26": "95ab06500bdd38e6dd4e6297a7674b9f19aee5bfb7d6619c0e3d25bc36a025a5",
+      "statecraft-s-own-hooks-2026-12-27": "d76a478801ee5bd83e3225786c8bc9639b8aebb87be1af7cc6723ef68853ea10",
+      "the-engine-version-is-named-once-2026-12-26": "7467112be0b4841ca233759e8fcd139f742632b5201cb739cf6baca7ff215481",
       "zlib-for-foldhash-alone-2026-12-23": "a7d8c7d70b9706bf014e2fca97ae734ff7e9e94e2ca9e6132f82c7656c7d32fa"
     },
     "sectionHeadings": [
@@ -136,13 +137,14 @@
       "Statecraft profile revision 49 (2026-12-25)",
       "spec-spine 0.33.0 ahead of profile revision 51 (2026-12-26)",
       "Statecraft profile revision 51 (2026-12-26)",
-      "The engine version is named once (2026-12-26)"
+      "The engine version is named once (2026-12-26)",
+      "Statecraft's own hooks (2026-12-27)"
     ],
     "specPath": "specs/001-governed-harness/spec.md",
     "status": "approved",
     "summary": "This repository's own governance surface: the spec-spine gate chain, the committed .derived shard trees it compares against, the merge driver that keeps those shards mergeable, and the Claude Code session kit that constrains what an agent may do here. Spec 000 governs what the crate emits; this spec governs what the repository does to keep 000 honest. It exists because 000 section 4 became a normative cross-language contract while nothing mechanically checked that the corpus stating it stayed coherent with the code implementing it.\n",
     "title": "The governed harness (spec-spine self-governance and the session kit)"
   },
-  "shardHash": "473f49831e7b579cf3ce5bd93044ed5fc6f7ddac68ba98c07d1ae5dc4549d961",
+  "shardHash": "eac174d878815838bd6e47aa3c6312e9e31561e516442cec11d6332511e6e6dd",
   "specVersion": "1.11.0"
 }

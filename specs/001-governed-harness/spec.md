@@ -128,6 +128,11 @@ by regenerating from the merged tree; what proves the result correct is
 `check` on the merge commit, which runs whether or not the driver is
 registered.
 
+**The local hooks are Statecraft's own (2026-12-27).** `.claude/settings.json`
+holds permissions and no hooks. `statecraft-cli home apply` installs the hooks
+once per machine, for every repository that has `.statecraft/environment.json`.
+A machine or cloud session without `home apply` has no local gate, only CI.
+
 ## 4. Out of scope
 
 Cross-triple determinism of the shard trees, which spec-spine proves for its own
@@ -150,6 +155,7 @@ make, each one a thing that would silently rot if the kit were updated by hand.
 make gate
 test "$(ls .claude/skills | wc -l | tr -d ' ')" = 10
 test -f .claude/settings.json
+jq -e 'has("hooks") | not' .claude/settings.json
 test -f .mcp.json
 test -f .githooks/merge-derived-index.sh
 grep -q 'gate.sh governance' Makefile
@@ -395,3 +401,16 @@ policy-isolation guard refuses `spec-spine.toml` beside either file, so every
 move of the pin left both naming the old version until a later change. They now
 point to `[meta] required_version` in `spec-spine.toml` and name no version. The
 pin itself does not change here.
+
+## Statecraft's own hooks (2026-12-27)
+
+The owner decided that Statecraft's own hooks replace the four that
+`.claude/settings.json` carried, a copy of the spec-spine kit's. spec-spine
+removed the kit in its release 0.23.0, so the copy received no fixes, and it
+chose the engine without reading the pin. Permissions stay. The owner accepted
+the consequence that section 3 states: without `home apply` there is no local
+gate, only CI. CI judges the same tree and is unchanged.
+
+Statecraft's pull-request hook refuses when no engine matches the pin; `make
+tools` installs the pinned one. `AGENTS.md` and the `/setup` skill no longer
+describe a kit to copy from or hooks in this repository.

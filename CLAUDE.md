@@ -118,6 +118,12 @@ To enable the derived-artifact merge driver in a fresh clone, run
 `./.githooks/enable-merge-driver.sh` once. It writes only to `.git/config` and
 never replaces the staleness gate.
 
+The Claude Code hooks are Statecraft's own, installed once per machine by
+`statecraft-cli home apply`; this repository carries none (spec 001 section 3).
+Their pull-request gate refuses when no engine matches the pin: run `make
+tools` once per checkout or worktree. A machine or cloud session without `home
+apply` has no local gate, only CI.
+
 Never resolve a coupling failure by rewriting a spec to match code already
 written. Surface the contradiction instead; a `Spec-Drift-Waiver:` is a human
 instrument and an agent never writes one on its own authority

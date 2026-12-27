@@ -25,7 +25,7 @@
       "contentHash": "5e39637ab19f54b29c19154a13161c94da5511ad696b8ff1626950da68412e29"
     },
     ".claude/settings.json": {
-      "contentHash": "f89da47a6f27e7f4c1ed65424144858a8bef1e15d01708eb437d2c27f8bd60c8"
+      "contentHash": "61d7ebd5a82a26c77cc41c2fa7c2225f2568ba5848b1429163bde02aad9b903b"
     },
     ".claude/skills/build/SKILL.md": {
       "contentHash": "ec0da9456c8324b71207a0b53cb27b2e29bebe60c4aa957ad360491825a0f676"
@@ -43,7 +43,7 @@
       "contentHash": "765db1e6bc5cfc84791a0f175eebc2d1a2b71c8a97fec11e74c61b6f6593ebef"
     },
     ".claude/skills/setup/SKILL.md": {
-      "contentHash": "8ef4a14df8b66224e6dea619b7b6a80c11e65c8a5b7f4199d2c5456d41ef9554"
+      "contentHash": "c2f9b8aab2781c852e6147b6430a962ff12a3a54d7f3125b0b6f44a41ec32073"
     },
     ".claude/skills/shepherd/SKILL.md": {
       "contentHash": "8e23b46c1fb7173f4bb06b81de6225bbd2f6b8471f03fdd81ca354f919baf61a"
@@ -100,10 +100,10 @@
       "contentHash": "6ecadb5574c8ac44f72cb0e0be2c2d591cdfc0b7088035194f62f5333cb72de8"
     },
     "AGENTS.md": {
-      "contentHash": "87a66aa283691bf2e225655957f95ab0fb22f2cb03cefd220cba9a25c0d08c4a"
+      "contentHash": "83c5daf69ea76e0d399c01210fc63cd77f77f72d860cbf4a4a1931609545b2f5"
     },
     "CLAUDE.md": {
-      "contentHash": "2f6fa42aece0b41b60aaa2a1baedf052d712434bf3216eccda6703c52e098972"
+      "contentHash": "d5792a4926d0f1462c74c239ae9067a50ed148376fb294688cdd61170dd990d1"
     },
     "Makefile": {
       "contentHash": "4a9c97e32a8c5a9f9439aa59338c7cd58b39480fc507a058b573847c1b065e1b"
